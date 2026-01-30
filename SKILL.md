@@ -41,6 +41,9 @@ For example, to mark task 3 as in progress: `task done 3`
 ### How to add a new task
 You can add a task titled 'hello world' with the tag `bar`, in project `foo` with:
 `task add project:foo +bar hello world`
+
+A task can depend on other tasks. Here's how to create a task that depends on tasks 3 and 4
+`task add project:foo +bar depends:3,4 hello world`
 ``
 
 ## Rules
