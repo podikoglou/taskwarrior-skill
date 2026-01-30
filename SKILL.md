@@ -44,6 +44,19 @@ You can add a task titled 'hello world' with the tag `bar`, in project `foo` wit
 
 A task can depend on other tasks. Here's how to create a task that depends on tasks 3 and 4
 `task add project:foo +bar depends:3,4 hello world`
+
+### How to modify a task
+To modify a task you first use the same syntax for querying tasks (you can just
+use the task ID you have it instead) then the `mod` command, then the updated
+properties.
+
+To modify task 4 and add the `bar` tag, do: `task 4 mod +bar`
+To change the project of task 4 to `foo`, do `task 4 mod project:foo`
+To change the dependencies of task 4 to 2 and 3, do `task 4 mod depends:2,3`
+
+NOTE: You cannot append a dependency; if you want to add a new dependency,
+re-specify all the dependencies.
+
 ``
 
 ## Rules
